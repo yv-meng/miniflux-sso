@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 /usr/local/miniflux-sso/bin/gateway_server.py --app miniflux-sso --adapter miniflux
