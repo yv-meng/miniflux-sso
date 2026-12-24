@@ -1,0 +1,22 @@
+[Unit]
+Description=Miniflux RSS Hub
+After=network.target
+
+[Service]
+Type=simple
+User=miniflux-sso
+Group=miniflux-sso
+ExecStart=/usr/local/miniflux-sso/bin/miniflux-sso
+Environment=DATA_DIR=/usr/local/miniflux-sso/data
+MemoryMax=256M
+CPUQuota=50%
+LimitNOFILE=65536
+LimitNPROC=128
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/usr/local/miniflux-sso/data /usr/local/miniflux-sso/logs /var/api -/tmp/api
+PrivateDevices=true
+
+[Install]
+WantedBy=multi-user.target
