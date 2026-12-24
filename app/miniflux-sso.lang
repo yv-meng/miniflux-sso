@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: Miniflux 的 TOS 认证网关、访问审计与 webhook 事件入口；把条目/订阅源/用户/登录/分类/集成事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: Miniflux 的 TOS 认证网关、访问审计与 webhook 事件入口；把条目/订阅源/用户/登录/分类/集成事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: Miniflux 的 TOS 认证网关、访问审计与 webhook 事件入口；把条目/订阅源/用户/登录/分类/集成事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: Miniflux 的 TOS 认证网关、访问审计与 webhook 事件入口；把条目/订阅源/用户/登录/分类/集成事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "Miniflux RSS Hub"
+auth = "Awa"
+descript = "Miniflux RSS Hub: TOS-authenticated gateway, access audit and webhook event bridge for Miniflux. Normalizes entry, feed, user, login, category and integration events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/miniflux-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
